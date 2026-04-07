@@ -1,0 +1,13 @@
+def clima_semanal():
+    temps = []
+    print("--- Registro de Temperaturas (7 días) ---")
+    
+    for i in range(1, 8):
+        t = float(input(f"Ingresa temperatura del día {i}: "))
+        temps.append(t)
+    
+    # max() busca el número más grande y min() el más pequeño
+    print(f"La más caliente fue: {max(temps)}°C")
+    print(f"La más fría fue: {min(temps)}°C")
+
+clima_semanal()
