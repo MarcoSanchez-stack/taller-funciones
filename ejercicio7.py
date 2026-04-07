@@ -2,7 +2,7 @@ def reporte_estudiante():
     nombre = input("Nombre del alumno: ")
     nota = float(input(f"Nota de {nombre}: "))
     
-    # Usamos tuplas (mínimo, máximo, letra)
+    
     escalas = [
         (4.5, 5.0, "A"),
         (3.5, 4.4, "B"),

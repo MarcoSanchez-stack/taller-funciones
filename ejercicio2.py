@@ -5,10 +5,10 @@ def obtener_aprobados(lista_estudiantes):
     # Recorremos cada pareja (nombre, nota)
     for nombre, nota in lista_estudiantes: #for es un ciclo finito, el while es un ciclo que se le da una condicion para romperse
         if nota >= 3.0:
-            aprobados.append(nombre) #append papra agregar un elemento en la lista de aprobados
-    return aprobados #devuelve los estudiantes con notas mayor o igual a 3.0
+            aprobados.append(nombre) 
+    return aprobados 
 
-#la variable es para los datos de los estudiantes ingresados, contiene las tuplas de nombre y nota
+
 estudiantes_registro = [] 
 while True:
     nom = input("Nombre del estudiante (o 'fin'): ")

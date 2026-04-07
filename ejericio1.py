@@ -7,7 +7,7 @@ def analizar_notas(lista_notas):
     nota_baja = min(lista_notas)
     return promedio, nota_alta, nota_baja, suma, longitud #devuelve una tupla de 5 elementos
 
-# --- AQUÍ EMPIEZA LA PARTE PARA INGRESAR DATOS ---3
+
 
 
 notas_usuario = [] # Creamos una lista vacía para ir guardando lo que escribas

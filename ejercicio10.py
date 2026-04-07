@@ -49,5 +49,5 @@ def sistema_votacion():
     else:
         print("No se ingresó ningún voto.")
 
-# ESTA LÍNEA ES EL "ENCENDIDO" (Debe estar pegada a la izquierda)
+
 sistema_votacion()
